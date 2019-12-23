@@ -1,0 +1,99 @@
+# CLAUS API 정리
+
+
+
+## 홈
+
+
+
+| 기능                  | CRUD | URI                    |
+| --------------------- | ---- | ---------------------- |
+| 홈화면 검색 기능      | GET  | /claus/search?keyword= |
+| 인기 카페 리스트 조회 | GET  | /claus/cafe/popular    |
+| PLUS 리스트 조회      | GET  | /claus/plus            |
+| Editor 리스트 조회    | GET  | /claus/plus/editor     |
+| hotplace 리스트 조회  | GET  | /claus/hotplace        |
+
+
+
+## 검색
+
+| 기능               | CRUD | URI                    |
+| ------------------ | ---- | ---------------------- |
+| 검색화면 검색 기능 | GET  | /claus/search?keyword= |
+| 최근 검색어 조회   | GET  | /claus/search/recent   |
+
+
+
+## 카페 상세보기
+
+
+
+| 기능                  | CRUD | URI                        |
+| --------------------- | ---- | -------------------------- |
+| CAFE 상세 정보        | GET  | /claus/cafe/info?cafeId=   |
+| CAFE 리뷰 리스트 조회 | GET  | /claus/cafe/review?cafeId= |
+| 주변 CAFE LIST        | GET  | /claus/cafe/near?cafeId=   |
+
+
+
+## 리뷰
+
+| 기능                 | CRUD | URI                           |
+| -------------------- | ---- | ----------------------------- |
+| 인기리뷰 리스트 조회 | GET  | /claus/review/popular         |
+| 최신리뷰 리스트 조회 | GET  | /claus/review/recent          |
+| 리뷰 상세 조회       | GET  | /claus/review/info?reviewId=? |
+| 리뷰 작성            | POST | /claus/review                 |
+| 리뷰 수정            | PUT  | /claus/review                 |
+
+
+
+
+
+
+
+## 위치
+
+| 기능                   | CRUD | URI                                           |
+| ---------------------- | ---- | --------------------------------------------- |
+| 위치로  주변 카페 검색 | GET  | /claus/location/search?logitude= & latitude = |
+
+
+
+## FOR YOU
+
+
+
+
+
+## 스토어
+
+| 기능                                      | CRUD | URI                                 |
+| ----------------------------------------- | ---- | ----------------------------------- |
+| 카테고리별 카페에서 판매 항목 리스트 조회 | GET  | /claus/store?cafeId= & categoryId = |
+| 판매 항목 상세 조회                       | GET  | /claus/store?itemId =               |
+| 구매하기                                  | POST | /claus/store                        |
+|                                           |      |                                     |
+
+
+
+## 마이페이지
+
+| 기능                          | CRUD | URI  |
+| ----------------------------- | ---- | ---- |
+| 내가 쓴 리뷰 조회             | GET  |      |
+| 플러스 COLLECTION 리스트 조회 | GET  |      |
+| CAFE COLLECTION 리스트 조회   | GET  |      |
+| 현재 스탬프 현황 조회         | GET  |      |
+| 스탬프 적립 내역 조회         | GET  |      |
+| 쿠폰 내역 조회                | GET  |      |
+
+## 플러스
+
+
+
+
+
+
+
