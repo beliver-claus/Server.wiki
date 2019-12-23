@@ -8,7 +8,7 @@
 
 | 기능                  | CRUD | URI                    |
 | --------------------- | ---- | ---------------------- |
-| 홈화면 검색 기능      | GET  | /claus/search?keyword= |
+| [홈화면 검색 기능](https://github.com/beliver-claus/Server/wiki/%ED%99%88%ED%99%94%EB%A9%B4-%EA%B2%80%EC%83%89-%EA%B8%B0%EB%8A%A5)      | GET  | /claus/search?keyword= |
 | 인기 카페 리스트 조회 | GET  | /claus/cafe/popular    |
 | PLUS 리스트 조회      | GET  | /claus/plus            |
 | Editor 리스트 조회    | GET  | /claus/plus/editor     |
