@@ -46,6 +46,7 @@ Content-Type: application/json,
 ```json
 {
     "status" : 404,
+    "success": false,
     "message" : "hotplace 리스트 조회 실패",
     "data" : null
 }
@@ -56,6 +57,7 @@ Content-Type: application/json,
 ```json
 {
     "status" : 600,
+    "success": false,
     "message" : "데이터베이스 에러",
     "data" : null
 }
@@ -66,6 +68,7 @@ Content-Type: application/json,
 ```json
 {
     "status" : 500,
+    "success": false,
     "message" : "서버 내부 에러",
     "data" : null
 }
