@@ -88,7 +88,7 @@
 | [플러스 COLLECTION 리스트 조회](https://github.com/beliver-claus/Server/wiki/%ED%94%8C%EB%9F%AC%EC%8A%A4-COLLECTION-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C) | GET  |  /claus/my/plus    |
 | [CAFE COLLECTION 리스트 조회](https://github.com/beliver-claus/Server/wiki/CAFE-COLLECTION-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C) | GET  |/claus/my/cafe      |
 | [현재 스탬프 현황 조회](https://github.com/beliver-claus/Server/wiki/%ED%98%84%EC%9E%AC-%EC%8A%A4%ED%83%AC%ED%94%84-%ED%98%84%ED%99%A9-%EC%A1%B0%ED%9A%8C)         | GET  | /claus/my/stamp      |
-| [스탬프 적립 내역 조회](https://github.com/beliver-claus/Server/wiki/%EC%8A%A4%ED%83%AC%ED%94%84-%EC%A0%81%EB%A6%BD-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C)         | GET  | /claus/my/stamp/detail   |
+| [스탬프 적립 내역 조회](https://github.com/beliver-claus/Server/wiki/%EC%8A%A4%ED%83%AC%ED%94%84-%EC%A0%81%EB%A6%BD-%EB%82%B4%EC%97%AD-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)         | GET  | /claus/my/stamp/detail   |
 | [쿠폰 내역 조회](https://github.com/beliver-claus/Server/wiki/%EC%BF%A0%ED%8F%B0-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C)               | GET  |/claus/my/coupon      |
 
 ## 플러스
