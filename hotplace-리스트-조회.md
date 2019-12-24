@@ -25,16 +25,16 @@ Content-Type: application/json,
     "data": [
              {
               "HOT_PLACE_IDX" : 1,
-              "HOT_PLACE_IMG" : : "www.aws.s3/123213/232",
+              "HOT_PLACE_IMG" :  "www.aws.s3/123213/232",
               "HOT_PLACE_NAME" : "연남동"
              },             
              {
               "HOT_PLACE_IDX" : 2,
-              "HOT_PLACE_IMG" : : "www.aws.s3/123213/232",
+              "HOT_PLACE_IMG" :  "www.aws.s3/123213/232",
               "HOT_PLACE_NAME" : "이태원"
              },             {
               "HOT_PLACE_IDX" : 3,
-              "HOT_PLACE_IMG" : : "www.aws.s3/123213/232",
+              "HOT_PLACE_IMG" :  "www.aws.s3/123213/232",
               "HOT_PLACE_NAME" : "가로수길"
              }
             ]
