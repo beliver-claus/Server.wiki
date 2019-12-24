@@ -55,7 +55,7 @@ Content-Type: application/json
               "PLUS_CAFE_IDX" : 1,
               "PLUS_CAFE_COMMENT" : "그러니까 여기는.. 책도 팔고 화장품도 팔고 가구도 팔고 조명도 팔고 연필,노트 그리고 커피까지!? 
 소규모 가구 브랜드로 시작했던 마켐엠이 복합문화공간 마켓엠 FLASK로  변신했다. ",
-              "PLUS_CAFE_IMG_LIST " [
+              "PLUS_CAFE_IMG_LIST " :[
                 {
                  "PLUS_CAFE_IMG_URI" : "www.aws.s3/123/2322"
                 },
@@ -72,7 +72,7 @@ Content-Type: application/json
               "PLUS_CAFE_IDX" : 1,
               "PLUS_CAFE_COMMENT" : "그러니까 여기는.. 책도 팔고 화장품도 팔고 가구도 팔고 조명도 팔고 연필,노트 그리고 커피까지!? 
 소규모 가구 브랜드로 시작했던 마켐엠이 복합문화공간 마켓엠 FLASK로  변신했다. ",
-              "PLUS_CAFE_IMG_LIST " [
+              "PLUS_CAFE_IMG_LIST " :[
                 {
                  "PLUS_CAFE_IMG_URI" : "www.aws.s3/123/2322"
                 },
