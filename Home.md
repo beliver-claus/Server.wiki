@@ -21,7 +21,7 @@
 | 기능               | CRUD | URI                    |
 | ------------------ | ---- | ---------------------- |
 | [검색화면 검색 기능](https://github.com/beliver-claus/Server/wiki/%ED%99%88%ED%99%94%EB%A9%B4-%EA%B2%80%EC%83%89-%EA%B8%B0%EB%8A%A5) | GET  | /claus/search?keyword= |
-|[북마크 수정]()     |  PUT        | /claus/cafe/bookmark        |
+|[북마크 수정](https://github.com/beliver-claus/Server/wiki/%EB%B6%81%EB%A7%88%ED%81%AC-%EC%88%98%EC%A0%95-%EA%B8%B0%EB%8A%A5)     |  PUT        | /claus/cafe/bookmark        |
 
 
 
@@ -35,7 +35,7 @@
 | CAFE 상세 정보        | GET  | /claus/cafe/info?cafeId=   |
 | CAFE 리뷰 리스트 조회 | GET  | /claus/cafe/review?cafeId= |
 | 주변 CAFE LIST        | GET  | /claus/cafe/near?cafeId=   |
-
+|[북마크 수정](https://github.com/beliver-claus/Server/wiki/%EB%B6%81%EB%A7%88%ED%81%AC-%EC%88%98%EC%A0%95-%EA%B8%B0%EB%8A%A5)     |  PUT        | /claus/cafe/bookmark        |
 
 
 ## 리뷰
