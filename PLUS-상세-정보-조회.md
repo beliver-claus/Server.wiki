@@ -31,7 +31,11 @@ Content-Type: application/json
 언제나 나를 행복하게 만들어주는 이것들!!
 이 중에서도 쇼핑과 카페가 더해졌다고 하니,, 혹시 여기는 나를 위한 공간이 아닐까?! " ,
 
-             "PLUS_CAFE_LIST" :[
+             "PLUS_EDITOR_IMG" : "www.aws.s3/222/22",
+             "PLUS_EDITOR_NAME": "빌리버",
+             "PLUS_EDITOR_COMMENT" : "유니크한 공간을 찾아가 
+                                     우리만의 특별한 장소로 기억하도록",
+              "PLUS_CAFE_LIST" :[
  
               {
               "PLUS_CAFE_IDX" : 1,
