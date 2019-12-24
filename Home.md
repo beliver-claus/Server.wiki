@@ -32,9 +32,9 @@
 
 | 기능                  | CRUD | URI                        |
 | --------------------- | ---- | -------------------------- |
-| CAFE 상세 정보        | GET  | /claus/cafe/info?cafeId=   |
-| CAFE 리뷰 리스트 조회 | GET  | /claus/cafe/review?cafeId= |
-| 주변 CAFE LIST        | GET  | /claus/cafe/near?cafeId=   |
+| [CAFE 상세 정보](https://github.com/beliver-claus/Server/wiki/%EC%B9%B4%ED%8E%98-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)        | GET  | /claus/cafe/info?cafeId=   |
+| [CAFE 리뷰 리스트 조회](https://github.com/beliver-claus/Server/wiki/%EC%B9%B4%ED%8E%98-%EB%A6%AC%EB%B7%B0-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C) | GET  | /claus/cafe/review?cafeId= |
+| [주변 CAFE LIST](https://github.com/beliver-claus/Server/wiki/%EC%A3%BC%EB%B3%80-%EC%B9%B4%ED%8E%98-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)        | GET  | /claus/cafe/near?cafeId=   |
 |[북마크 수정](https://github.com/beliver-claus/Server/wiki/%EB%B6%81%EB%A7%88%ED%81%AC-%EC%88%98%EC%A0%95-%EA%B8%B0%EB%8A%A5)     |  PUT        | /claus/cafe/bookmark?cafeId=        |
 
 
