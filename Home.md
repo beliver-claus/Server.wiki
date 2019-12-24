@@ -47,7 +47,7 @@
 | 리뷰 상세 조회       | GET  | /claus/review/info?reviewId=? |
 | 리뷰 작성            | POST | /claus/review                 |
 | 리뷰 수정            | PUT  | /claus/review                 |
-
+| 리뷰 신고            | POST | /claus/review/report          |
 
 
 
