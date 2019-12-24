@@ -63,8 +63,9 @@
 
 
 ## FOR YOU
-
-
+|     기능             |   CRUD        |    URI   |
+|---------------------|---------------|----------|
+|  FOR YOU 필터링 적용 카페 리스트 조회   |  GET             |   /claus/foryou?keyword= &keyword= & keyword= & keyword=      |
 
 
 
