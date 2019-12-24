@@ -1,29 +1,47 @@
-## 
+## 홈화면 Editor 리스트 조회
 
-> 
+> 선필 19.12.24
 
 | 메소드 | 경로 | 설명 |
 | ------ | ---- | ---- |
-|        |      |      |
+|     GET   |  /claus/plus/editor    |  홈화면 Editor 리스트 조회 |
 
 #### 요청 헤더
 
 ```
-Content-Type: application/json,
-token : 토큰 값
+Content-Type: application/json
 
 ```
 
 #### 응답 바디
 
-**검색 키워드 리스트 조회 성공시**
+**Editor 리스트 조회 성공시**
 
 ```json
 {
     "status": 200,
     "success": true,
-    "message": " ",
-    "data":
+    "message": "Editor 리스트 조회 성공",
+    "data":  [
+             {
+                "PLUS_EDITOR_IDX" : 1,
+                "PLUS_EDITOR_IMG" : "www.aws.s3/1232/2132",
+                "PLUS_EDITOR_NAME" : "빌리버",
+                "PLUS_EDITOR_COMMENT" : "안녕하세요"
+              },
+              {
+                "PLUS_EDITOR_IDX" : 2,
+                "PLUS_EDITOR_IMG" : "www.aws.s3/1232/2132",
+                "PLUS_EDITOR_NAME" : "빌리버",
+                "PLUS_EDITOR_COMMENT" : "안녕하세요"
+              },   
+              {
+                "PLUS_EDITOR_IDX" : 3,
+                "PLUS_EDITOR_IMG" : "www.aws.s3/1232/2132",
+                "PLUS_EDITOR_NAME" : "빌리버",
+                "PLUS_EDITOR_COMMENT" : "안녕하세요"
+              },             
+             ]
 }
 ```
 
@@ -32,7 +50,7 @@ token : 토큰 값
 ```json
 {
     "status" : 404,
-    "message" : " ",
+    "message" : "Editor 리스트 조회 실패",
     "data" : null
 }
 ```
