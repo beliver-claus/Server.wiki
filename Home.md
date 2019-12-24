@@ -93,7 +93,9 @@
 
 ## 플러스
 
-
+| 기능                          | CRUD | URI  |
+| ----------------------------- | ---- | ---- |
+| [PLUS 상세 정보 조회](https://github.com/beliver-claus/Server/wiki/PLUS-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)              | GET   |   /claus/plus/detail   |
 
 
 
