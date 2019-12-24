@@ -65,11 +65,11 @@
 ## FOR YOU
 |     기능             |   CRUD        |    URI   |
 |---------------------|---------------|----------|
-|  FOR YOU 필터링 적용 카페 리스트 조회   |  GET             |   /claus/foryou?keyword= &keyword= & keyword= & keyword=      |
+|  [FOR YOU 필터링 적용 카페 리스트 조회](https://github.com/beliver-claus/Server/wiki/FOR-YOU-%ED%95%84%ED%84%B0%EB%A7%81-%EC%A0%81%EC%9A%A9-%EC%B9%B4%ED%8E%98-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)   |  GET             |   /claus/foryou?keyword= &keyword= & keyword= & keyword=      |
 
 
 
-## 스토어
+## 스토어  ==> 결제 모듈 사용시정의 할 수 있어 따로 문서화 안함 
 
 | 기능                                      | CRUD | URI                                 |
 | ----------------------------------------- | ---- | ----------------------------------- |
