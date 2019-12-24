@@ -29,21 +29,24 @@ Content-Type: application/json,
                 "PLUS_IMG" : "www.aws.s3/123232/232",
                 "PLUS_TITLE" : "카페는 사진 찍으러 가는거 아니었나요?",
                 "PLUS_SUMMARY" :"요즘따라 셀카가 마음에 들지 않던 이유 
-                 그거 다.. 조명때문에요 이리오세요:)"  
+                 그거 다.. 조명때문에요 이리오세요:)",
+                "PLUS_EDITOR" : "세은"  
              },
              {
                 "PLUS_IDX" : 2,
                 "PLUS_IMG" : "www.aws.s3/123232/232",
                 "PLUS_TITLE" : "카페는 사진 찍으러 가는거 아니었나요?",
                 "PLUS_SUMMARY" :"요즘따라 셀카가 마음에 들지 않던 이유 
-                 그거 다.. 조명때문에요 이리오세요:)"  
+                 그거 다.. 조명때문에요 이리오세요:)",
+                "PLUS_EDITOR" : "세은"    
              },
              {
                 "PLUS_IDX" : 3,
                 "PLUS_IMG" : "www.aws.s3/123232/232",
                 "PLUS_TITLE" : "카페는 사진 찍으러 가는거 아니었나요?",
                 "PLUS_SUMMARY" :"요즘따라 셀카가 마음에 들지 않던 이유 
-                 그거 다.. 조명때문에요 이리오세요:)"  
+                 그거 다.. 조명때문에요 이리오세요:)",
+                "PLUS_EDITOR" : "세은"    
              }
             ]
 }
