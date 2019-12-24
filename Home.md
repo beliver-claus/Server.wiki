@@ -83,12 +83,13 @@
 
 | 기능                          | CRUD | URI  |
 | ----------------------------- | ---- | ---- |
-| 내가 쓴 리뷰 조회             | GET  |      |
-| 플러스 COLLECTION 리스트 조회 | GET  |      |
-| CAFE COLLECTION 리스트 조회   | GET  |      |
-| 현재 스탬프 현황 조회         | GET  |      |
-| 스탬프 적립 내역 조회         | GET  |      |
-| 쿠폰 내역 조회                | GET  |      |
+| 내 정보 조회                     | GET  |   /claus/my/info    |
+| 내가 쓴 리뷰 조회             | GET  |  /claus/my/review    |
+| 플러스 COLLECTION 리스트 조회 | GET  |  /claus/my/plus    |
+| CAFE COLLECTION 리스트 조회   | GET  |/claus/my/cafe      |
+| 현재 스탬프 현황 조회         | GET  | /claus/my/stamp      |
+| 스탬프 적립 내역 조회         | GET  | /claus/my/stamp/detail   |
+| 쿠폰 내역 조회                | GET  |/claus/my/coupon      |
 
 ## 플러스
 
