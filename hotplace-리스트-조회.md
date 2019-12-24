@@ -1,29 +1,43 @@
-## 
+## 홈화면 hotplace 리스트 조회
 
-> 
+> 선필 19.12.24
 
 | 메소드 | 경로 | 설명 |
 | ------ | ---- | ---- |
-|        |      |      |
+|   GET  | /claus/hotplace |  홈화면 hotplace 리스트 조회   |
 
 #### 요청 헤더
 
 ```
 Content-Type: application/json,
-token : 토큰 값
 
 ```
 
 #### 응답 바디
 
-**검색 키워드 리스트 조회 성공시**
+**hotplace 리스트 조회 성공시**
 
 ```json
 {
     "status": 200,
     "success": true,
-    "message": " ",
-    "data":
+    "message": "hotplace 리스트 조회 성공",
+    "data": [
+             {
+              "HOT_PLACE_IDX" : 1,
+              "HOT_PLACE_IMG: : "www.aws.s3/123213/232",
+              "HOT_PLACE_NAME" : "연남동"
+             },             
+             {
+              "HOT_PLACE_IDX" : 2,
+              "HOT_PLACE_IMG: : "www.aws.s3/123213/232",
+              "HOT_PLACE_NAME" : "이태원"
+             },             {
+              "HOT_PLACE_IDX" : 3,
+              "HOT_PLACE_IMG: : "www.aws.s3/123213/232",
+              "HOT_PLACE_NAME" : "가로수길"
+             }
+            ]
 }
 ```
 
@@ -32,7 +46,7 @@ token : 토큰 값
 ```json
 {
     "status" : 404,
-    "message" : " ",
+    "message" : "hotplace 리스트 조회 실패",
     "data" : null
 }
 ```
