@@ -27,19 +27,19 @@ token : 토큰값
             "PLUS_IMG" :"www.aws.s3/1323/232",
             "PLUS_IDX" :1,
             "PLUS_TITLE" : "제목"
-            "PLUS_EDITOR_NAME : "이름"
+            "PLUS_EDITOR_NAME" : "이름"
             },
            {
             "PLUS_IMG" :"www.aws.s3/1323/232",
             "PLUS_IDX" :2,
             "PLUS_TITLE" : "제목"
-            "PLUS_EDITOR_NAME : "이름"
+            "PLUS_EDITOR_NAME" : "이름"
             },
            {
             "PLUS_IMG" :"www.aws.s3/1323/232",
             "PLUS_IDX" :3,
             "PLUS_TITLE" : "제목"
-            "PLUS_EDITOR_NAME : "이름"
+            "PLUS_EDITOR_NAME" : "이름"
             }
             ]
 }
