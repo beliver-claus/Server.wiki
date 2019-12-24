@@ -42,12 +42,12 @@
 
 | 기능                 | CRUD | URI                           |
 | -------------------- | ---- | ----------------------------- |
-| 인기리뷰 리스트 조회 | GET  | /claus/review/popular         |
-| 최신리뷰 리스트 조회 | GET  | /claus/review/recent          |
-| 리뷰 상세 조회       | GET  | /claus/review/info?reviewId=? |
-| 리뷰 작성            | POST | /claus/review                 |
-| 리뷰 수정            | PUT  | /claus/review                 |
-| 리뷰 신고            | POST | /claus/review/report          |
+| [인기리뷰 리스트 조회](https://github.com/beliver-claus/Server/wiki/%EC%9D%B8%EA%B8%B0-%EB%A6%AC%EB%B7%B0-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C) | GET  | /claus/review/popular         |
+| [최신리뷰 리스트 조회](https://github.com/beliver-claus/Server/wiki/%EC%B5%9C%EC%8B%A0-%EB%A6%AC%EB%B7%B0-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C) | GET  | /claus/review/recent          |
+| [리뷰 상세 조회](https://github.com/beliver-claus/Server/wiki/%EB%A6%AC%EB%B7%B0-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)       | GET  | /claus/review/info?reviewId=? |
+| [리뷰 작성](https://github.com/beliver-claus/Server/wiki/%EB%A6%AC%EB%B7%B0-%EB%93%B1%EB%A1%9D)            | POST | /claus/review                 |
+| [리뷰 수정](https://github.com/beliver-claus/Server/wiki/%EB%A6%AC%EB%B7%B0-%EC%88%98%EC%A0%95)            | PUT  | /claus/review                 |
+| [리뷰 신고](https://github.com/beliver-claus/Server/wiki/%EB%A6%AC%EB%B7%B0-%EC%8B%A0%EA%B3%A0)            | POST | /claus/review/report          |
 
 
 
