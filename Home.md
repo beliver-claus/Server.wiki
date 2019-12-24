@@ -21,6 +21,7 @@
 | 기능               | CRUD | URI                    |
 | ------------------ | ---- | ---------------------- |
 | [검색화면 검색 기능](https://github.com/beliver-claus/Server/wiki/%ED%99%88%ED%99%94%EB%A9%B4-%EA%B2%80%EC%83%89-%EA%B8%B0%EB%8A%A5) | GET  | /claus/search?keyword= |
+|[북마크 수정]()     |  PUT        | /claus/cafe/bookmark        |
 
 
 
